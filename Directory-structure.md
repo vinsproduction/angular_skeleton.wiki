@@ -13,7 +13,7 @@
 |   |   |   ├── index.html
 |   |   |   ├── index.css
 |   |   |   ├── controller.js
-│   │   |   ├── directive
+│   │   |   ├── directive.js
 │   │   |   ├── filter.js
 │   │   |   └── service.js
 |   |   └── captha
