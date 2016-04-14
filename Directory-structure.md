@@ -20,13 +20,13 @@
 |   |       ├── index.html
 |   |       ├── index.css
 |   |       ├── controller.js
-│   │       ├── directive
+│   │       ├── directive.js
 │   │       ├── filter.js
 │   │       └── service.js
 │   ├── home
 │   │   ├── controllers
-│   │   │   ├── FirstCtrl.js
-│   │   │   └── SecondCtrl.js
+│   │   │   ├── firstCtrl.js
+│   │   │   └── secondCtrl.js
 │   │   ├── directives
 │   │   │   └── directive1.js
 │   │   ├── filters
@@ -37,7 +37,7 @@
 │   │       └── service2.js
 │   └── about
 │       ├── controllers
-│       │   └── ThirdCtrl.js
+│       │   └── thirdCtrl.js
 │       ├── directives
 │       │   ├── directive2.js
 │       │   └── directive3.js
