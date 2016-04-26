@@ -8,6 +8,16 @@
 |   ├── app.directives.js
 |   ├── app.services.js
 |   |
+|   ├── base
+|   |    |
+|   |    ├── layout
+|   |    |   ├── layout.controllers.js
+|   |    |   └── layout.directives.js
+|   |    |  
+|   |    └── popups
+|   |        ├── popups.controllers.js
+|   |        └── popups.directives.js
+|   |
 |   ├── components
 |   |   |
 |   |   ├── timer
