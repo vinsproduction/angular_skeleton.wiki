@@ -8,8 +8,6 @@ ppc
 ├── jade
 |   |
 |   ├── index.jade
-|   ├── home.jade
-|   ├── about.jade
 |   |
 |   ├── base
 |   |   |
